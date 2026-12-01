@@ -265,7 +265,7 @@ main { min-height: 0; padding: 0 4rem; }
       ellie: "Saw the flight land twenty minutes early. Told the host and the driver." },
     { k: "Transfer", when: "Thursday, 16:25", img: "hero-car",
       guest: "The car is at the kerb, cool and quiet. The driver knows where she is going.",
-      agency: "One car and one driver for her three days. No change at the last minute.",
+      agency: "A car on disposal for her three days, with one driver. No change at the last minute.",
       ellie: "Sent the ride, logged each answer, put the car on the coordinator's map." },
     { k: "Hotel", when: "Thursday, 17:10", img: "river-night",
       guest: "No desk, no form. Her suite is ready, on the eighth floor.",
@@ -291,7 +291,7 @@ main { min-height: 0; padding: 0 4rem; }
     ["host", "Airport hosts", "<b>HK01</b> has landed, twenty minutes early. Gate B in ten minutes.", "At the gate", "A code and a sign. Never a name."],
     ["hotel", "Hotels", "<b>HK01</b> is fifteen minutes away. Is the suite ready?", "Suite ready", "A code and a suite. The hotel holds the name already."],
     ["restaurant", "Restaurants", "Table 8 tonight: one guest without shellfish. Can you confirm?", "Confirmed", "A table and a note. Never a name."],
-    ["advisor", "Client advisors", "Your client's car is five minutes from the residence.", "I am at the door", "The maison's side: the advisor knows the client."]
+    ["advisor", "Client advisors", "Your guest's car is five minutes from the residence.", "I am at the door", "The maison's side: the advisor knows the guest."]
   ];
 
   // ------------------------------------------------------------ the driver's conversation
@@ -351,7 +351,7 @@ main { min-height: 0; padding: 0 4rem; }
         return '<div class="cover">' +
           '<p class="eyebrow">' + (DMC ? "Prepared for " + esc(DMC) : "A guest's journey") + '</p>' +
           '<h1>She lands in Bangkok twenty minutes early. <em>Everyone</em> already knows.</h1>' +
-          '<p class="lede">A maison invites its most valued clients to three days of high jewellery. To your team, this guest is HK01.</p>' +
+          '<p class="lede">A maison invites its VVICs, its most valued guests, to three days of high jewellery. To your team, this guest is HK01.</p>' +
           '<ol class="thread">' + MOMENTS.map(function (m) { return '<li><b>' + m.k + '</b><span>' + m.when + '</span></li>'; }).join("") + '</ol>' +
         '</div>';
       } },
